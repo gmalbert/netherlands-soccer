@@ -6,7 +6,7 @@ from scripts.precompute_predictions import _weather_enabled
 
 
 ROOT = Path(__file__).resolve().parents[1]
-CORE_REF = "799e4fb9761426a677db6ad61841a824a990eba3"
+CORE_REF = "7b58b673d6a7facf8dcc199ce13c0ce5f40a123a"
 CORE_VERSION = "1.4.3"
 
 
