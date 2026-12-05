@@ -49,5 +49,5 @@
   "calibration_method": "temperature_scaling",
   "production_model": "regularized_multinomial_logistic_regression",
   "release_gate": "best of no_odds and poisson beats class-prior baseline on the chronological split",
-  "generated_at": "2026-12-04T16:07:29.845402+00:00"
+  "generated_at": "2026-12-05T16:29:40.193810+00:00"
 }
