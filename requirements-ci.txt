@@ -1,6 +1,6 @@
 --index-url https://pypi.org/simple
 --extra-index-url https://download.pytorch.org/whl/cpu
-pitch-oracle-core[pipeline,diagnostics] @ git+https://github.com/gmalbert/pitch-oracle-core.git@7b58b67b1475f4cfe4fd0d817d0cf286bb5c6476
+pitch-oracle-core[pipeline,diagnostics] @ git+https://github.com/gmalbert/pitch-oracle-core.git@7b58b673d6a7facf8dcc199ce13c0ce5f40a123a
 # Keep CI on the same lightweight CPU-only PyTorch build as the deployment.
 torch==2.6.0+cpu
 shap==0.52.0
