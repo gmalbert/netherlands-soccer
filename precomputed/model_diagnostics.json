@@ -1,6 +1,6 @@
 {
   "model": "xgb_baseline.pkl",
   "features": 38,
-  "test_samples": 272,
-  "generated_at": "2026-12-07T20:54:44.280263+00:00"
+  "test_samples": 275,
+  "generated_at": "2026-12-08T19:39:27.040627+00:00"
 }
