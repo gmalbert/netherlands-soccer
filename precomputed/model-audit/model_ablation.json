@@ -55,7 +55,7 @@
         "accuracy": 0.5014792899408284,
         "log_loss": 1.0522094028169646,
         "brier_score": 0.623152018653851,
-        "calibration_error": 0.08529316491309741,
+        "calibration_error": 0.08529316491309738,
         "draw_recall": 0.0056179775280898875,
         "mean_confidence": 0.5579767971354657,
         "decisive_lean_rate": 0.48372781065088755
