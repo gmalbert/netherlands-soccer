@@ -29,3 +29,5 @@ data_files/weather_cache*.csv
 Thumbs.db
 *.code-workspace
 .commandcode/
+web/node_modules/
+dist/

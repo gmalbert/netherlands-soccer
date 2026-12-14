@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-14T22:28:58.059756+00:00",
+  "source_revision": null,
+  "league": {
+    "key": "eredivisie",
+    "display_name": "Eredivisie",
+    "theme": {
+      "primary": "#c8102e",
+      "primary_dark": "#8c0b20",
+      "sidebar": "#f8eff0",
+      "page": "#ffffff",
+      "border": "#e9d9da",
+      "muted": "#64748b"
+    },
+    "logo": "/data/logo.png",
+    "sidebar_logo": "/data/logo.png"
+  },
+  "pages": {
+    "overview": {
+      "url": "/data/overview.json",
+      "bytes": 4673,
+      "sha256": "8c8ba68f7689f291d69f0824da7190f0132b4736ed28a7f64b1b3c04b5360e10"
+    },
+    "predictions": {
+      "url": "/data/predictions.json",
+      "bytes": 46317,
+      "sha256": "1a064621eb7a14c2b2783fdc94219eca45e89d5b5a394fb2dda7e6f5dc487fc6"
+    },
+    "standings": {
+      "url": "/data/standings.json",
+      "bytes": 2863,
+      "sha256": "686c03eddda1cc67beab4c750959a4f279dd6ee53343d977ff7941247067a50b"
+    },
+    "statistics": {
+      "url": "/data/statistics.json",
+      "bytes": 791,
+      "sha256": "6dd4d7d4d7f438e31c01f574218f1ed2b50ab9624898d0a037ce9561e115765c"
+    },
+    "model-lab": {
+      "url": "/data/model-lab.json",
+      "bytes": 2439,
+      "sha256": "4c17536fdbe8b507afb3868de1e9402da81c0c80355d2fac327288379282ae91"
+    },
+    "raw-data": {
+      "url": "/data/raw-data.json",
+      "bytes": 698,
+      "sha256": "d95de0b97f37567253c62c8d8c1434749623be12eb55066253feaeeef93a83ea"
+    },
+    "teams": {
+      "url": "/data/teams.json",
+      "count": 25
+    }
+  }
+}
