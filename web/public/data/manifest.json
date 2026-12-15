@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T22:38:35.092868+00:00",
-  "source_revision": "a276d2f7aaf9fc9cad194857ce270e01359a4edc",
+  "generated_at": "2026-12-15T00:18:28.595702+00:00",
+  "source_revision": "21adba0bdf4e32e0d56b46eb17070008b6261a7b",
   "league": {
     "key": "eredivisie",
     "display_name": "Eredivisie",
@@ -19,33 +19,33 @@
   "pages": {
     "overview": {
       "url": "/data/overview.json",
-      "bytes": 4673,
-      "sha256": "8c8ba68f7689f291d69f0824da7190f0132b4736ed28a7f64b1b3c04b5360e10"
+      "bytes": 5570,
+      "sha256": "124b894e5ca31f63ee1da62acfa2e10e85e69f0cb3b13e2cfdba5a06e0144bf1"
     },
     "predictions": {
       "url": "/data/predictions.json",
-      "bytes": 46322,
-      "sha256": "b9750d940eeeb237c3d0bd76557843dc997b36d73a110d122ec61634c460a341"
+      "bytes": 54913,
+      "sha256": "c5a7481354c8b5ad0e3be270f046559458430f779149e0d74309dc223af5e73b"
     },
     "standings": {
       "url": "/data/standings.json",
-      "bytes": 2863,
-      "sha256": "686c03eddda1cc67beab4c750959a4f279dd6ee53343d977ff7941247067a50b"
+      "bytes": 2864,
+      "sha256": "57db65346086b7fd48e690a68e08352bc3e95fb6f2c63e4dc7590798e1a616fe"
     },
     "statistics": {
       "url": "/data/statistics.json",
-      "bytes": 791,
-      "sha256": "6dd4d7d4d7f438e31c01f574218f1ed2b50ab9624898d0a037ce9561e115765c"
+      "bytes": 792,
+      "sha256": "d9d33f597e92cf8bd97b07edd3da0dc695517d57791828e2e66462d1b07ec91e"
     },
     "model-lab": {
       "url": "/data/model-lab.json",
-      "bytes": 2439,
-      "sha256": "71db76e01e3eda6fb5c994d86c86e4830624324aa695314bb71b35252404deaa"
+      "bytes": 2436,
+      "sha256": "b5670af045870090e7ad20643c7a45d63dac0edceb4beed56e3e2c1b0a1adf4a"
     },
     "raw-data": {
       "url": "/data/raw-data.json",
-      "bytes": 551,
-      "sha256": "8b0c86322ce3aead6cdf68b3cf0c75e7d788f6806a0597663ac8412ffd9d4ab8"
+      "bytes": 630,
+      "sha256": "f81d035d920b8c4dd19d316a4157c7285c3cf27167bb10dd995a945f5da0fd83"
     },
     "teams": {
       "url": "/data/teams.json",
