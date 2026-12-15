@@ -18,9 +18,9 @@ concurrency:
 
 jobs:
   build-and-validate:
-    uses: gmalbert/pitch-oracle-core/.github/workflows/precompute-consumer.yml@1d8d80487358d02a1ce398a97a4ac74488b1bc29
+    uses: gmalbert/pitch-oracle-core/.github/workflows/precompute-consumer.yml@a4554b82f5032016c6f74261b595830b132237ed
     with:
-      core_ref: 1d8d80487358d02a1ce398a97a4ac74488b1bc29
+      core_ref: a4554b82f5032016c6f74261b595830b132237ed
       league_key: eredivisie
       data_command: >-
         python -m combine_raw_data &&
@@ -28,4 +28,5 @@ jobs:
         PITCH_ORACLE_DISABLE_WEATHER=1 python -m prepare_model_data
       training_command: python scripts/train_models.py
       prediction_command: python scripts/precompute_predictions.py
+      disable_weather: "0"
     secrets: inherit
