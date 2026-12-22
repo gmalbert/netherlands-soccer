@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T17:00:37.606758+00:00",
-  "source_revision": "8393e2cb0344f92bea7d6e4cdb375c2ecebc0619",
+  "generated_at": "2026-12-22T15:08:37.872379+00:00",
+  "source_revision": "dc32ef3b2745a20fd787cd1cc5c1e88b7c20c9a5",
   "league": {
     "key": "eredivisie",
     "display_name": "Eredivisie",
@@ -19,33 +19,33 @@
   "pages": {
     "overview": {
       "url": "/data/overview.json",
-      "bytes": 4775,
-      "sha256": "a450f55410242f3f53efa96e4f91f5beec4e6b28631e339d4c5e8931b5980148"
+      "bytes": 5370,
+      "sha256": "8bacdecabe2174fcf3ebd54601d227db2c578567bd555c8bef64432ca9d4847e"
     },
     "predictions": {
       "url": "/data/predictions.json",
-      "bytes": 46551,
-      "sha256": "2025a434a9cc3090c69549999ee49b9aea8e017e1ea023e185a0e1e2996d7da5"
+      "bytes": 52384,
+      "sha256": "e27c8360805d6ac520c4647ae6ccd8468e19f36fbc72911e4a804a4acb229d33"
     },
     "standings": {
       "url": "/data/standings.json",
-      "bytes": 2864,
-      "sha256": "57db65346086b7fd48e690a68e08352bc3e95fb6f2c63e4dc7590798e1a616fe"
+      "bytes": 2866,
+      "sha256": "ffb30c9bc859b1afc8380cde04a2aade500e91b52b64a64f1e70f6dc0dffcd3d"
     },
     "statistics": {
       "url": "/data/statistics.json",
-      "bytes": 792,
-      "sha256": "d9d33f597e92cf8bd97b07edd3da0dc695517d57791828e2e66462d1b07ec91e"
+      "bytes": 791,
+      "sha256": "bc99b68a35caa6871fbe5d0b1e7ae57f3f35ab5606faccd886395a7974cc8808"
     },
     "model-lab": {
       "url": "/data/model-lab.json",
-      "bytes": 2422,
-      "sha256": "a7bc894b88d8ca1fc14e1b4b45430c09fe28b8957f4b5b837beff719d6c2aa65"
+      "bytes": 2399,
+      "sha256": "39e2cffcddd5080c0bf2e465fee486a3253ebe18003f9926561da6fe1dd068c1"
     },
     "raw-data": {
       "url": "/data/raw-data.json",
       "bytes": 551,
-      "sha256": "c2432237065731c46dc56b4c159d2a2f50edc261a8040b3dd556d42690be6c9d"
+      "sha256": "1cd2b119ffc54953840b4588407cbd36a05fe5ac2a865ec4d66e5b84c6504407"
     },
     "teams": {
       "url": "/data/teams.json",
