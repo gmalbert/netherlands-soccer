@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:59:01.145362+00:00",
-  "source_revision": "eef574d46dca96a9af5c911ec010e54f1edf072a",
+  "generated_at": "2026-12-25T14:56:40.981173+00:00",
+  "source_revision": "bb1c6898382e2aa8f67b90434a805f9e3510f9cd",
   "league": {
     "key": "eredivisie",
     "display_name": "Eredivisie",
@@ -20,12 +20,12 @@
     "overview": {
       "url": "/data/overview.json",
       "bytes": 5672,
-      "sha256": "ee588bdf2cbdfa901a01d5505accfc4d7aabc07ffeee98396f4bf993f561084e"
+      "sha256": "3581c516ef6b880fe419a20b7adecd552e1b9f178529e998a5f6ece77b1a48c3"
     },
     "predictions": {
       "url": "/data/predictions.json",
-      "bytes": 55315,
-      "sha256": "052703455bb71ec0a27853e256055cb6cd7ffe4fbde40d3f36f20490b45d8746"
+      "bytes": 55377,
+      "sha256": "7f367ea3a6c61f400329439e981bc793d36e4fadf49d038b9fda28bfb0a442c0"
     },
     "standings": {
       "url": "/data/standings.json",
@@ -39,13 +39,13 @@
     },
     "model-lab": {
       "url": "/data/model-lab.json",
-      "bytes": 2375,
-      "sha256": "fe7ec3e384d645992cb519fd04f295f121ebe0922fbd522209a0b33a3deb15f4"
+      "bytes": 2363,
+      "sha256": "b8b101f432f9af5b08496b50c52c630362b06fffd1ab8850058c9604d8845430"
     },
     "raw-data": {
       "url": "/data/raw-data.json",
-      "bytes": 551,
-      "sha256": "efec6e999e75555622268d3b4c9cc8b9e9b53f63eee80498a021949659d92bb6"
+      "bytes": 630,
+      "sha256": "557b688d4b92957deb9c2d15d00b3c886d270316d6a78b0961dc68d47ed96e29"
     },
     "teams": {
       "url": "/data/teams.json",
